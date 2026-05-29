@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alesha Amjad CV</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      padding:40px;
+    }
+
+    .cv-container{
+      max-width:1000px;
+      margin:auto;
+      background:white;
+      padding:40px;
+      border-radius:15px;
+      box-shadow:0 0 20px rgba(0,0,0,0.1);
+    }
+
+    .header{
+      text-align:center;
+      margin-bottom:30px;
+    }
+
+    .header h1{
+      font-size:42px;
+      color:#0f172a;
+    }
+
+    .header p{
+      margin-top:10px;
+      color:#555;
+      font-size:18px;
+    }
+
+    .contact{
+      margin-top:15px;
+      line-height:1.8;
+      color:#333;
+    }
+
+    .section{
+      margin-top:35px;
+    }
+
+    .section h2{
+      color:#0f172a;
+      border-bottom:3px solid #0f172a;
+      padding-bottom:8px;
+      margin-bottom:15px;
+    }
+
+    .section p,
+    .section li{
+      color:#444;
+      line-height:1.8;
+      font-size:16px;
+    }
+
+    ul{
+      padding-left:20px;
+    }
+
+    .certificate-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:20px;
+      margin-top:20px;
+    }
+
+    .certificate-card{
+      background:#fff;
+      border:1px solid #ddd;
+      border-radius:12px;
+      overflow:hidden;
+      box-shadow:0 4px 10px rgba(0,0,0,0.08);
+    }
+
+    .certificate-card img{
+      width:100%;
+      height:250px;
+      object-fit:cover;
+    }
+
+    .certificate-card p{
+      padding:15px;
+      text-align:center;
+      font-weight:bold;
+      color:#0f172a;
+    }
+
+    .links a{
+      color:#2563eb;
+      text-decoration:none;
+    }
+
+    .links a:hover{
+      text-decoration:underline;
+    }
+
+    @media(max-width:768px){
+      body{
+        padding:15px;
+      }
+
+      .cv-container{
+        padding:20px;
+      }
+
+      .header h1{
+        font-size:30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="cv-container">
+
+    <!-- Header -->
+    <div class="header">
+      <h1>Alesha Amjad</h1>
+      <p>Student | Digital Forensics & Cybersecurity</p>
+
+      <div class="contact">
+        <p><strong>Phone:</strong> 0317-9119963</p>
+        <p><strong>Email:</strong> aleshaamjad5@gmail.com</p>
+        <p><strong>Location:</strong> Islamabad, Pakistan</p>
+
+        <div class="links">
+          <p>
+            <strong>LinkedIn:</strong>
+            <a href="https://www.linkedin.com/in/alesha-amjad-54691240b" target="_blank">
+              linkedin.com/in/alesha-amjad
+            </a>
+          </p>
+
+          <p>
+            <strong>GitHub:</strong>
+            <a href="https://AleshaAmjad7.github.io" target="_blank">
+              AleshaAmjad7.github.io
+            </a>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Career Objective -->
+    <div class="section">
+      <h2>Career Objective</h2>
+
+      <p>
+        Dedicated and motivated cybersecurity student pursuing BS in
+        Digital Forensics and Cybersecurity. Passionate about ethical
+        hacking, digital investigations, cyber defense, and emerging
+        technologies. Seeking opportunities to gain practical experience
+        and contribute to innovative cybersecurity projects.
+      </p>
+    </div>
+
+    <!-- Education -->
+    <div class="section">
+      <h2>Education</h2>
+
+      <ul>
+        <li>
+          <strong>BS Digital Forensics & Cybersecurity</strong><br>
+          Hamdard University Islamabad Campus (Currently Enrolled)
+        </li>
+
+        <li>
+          <strong>Intermediate</strong><br>
+          Read Foundation College, Mirpur AJK<br>
+          Score: 852 / 1200
+        </li>
+
+        <li>
+          <strong>Matriculation</strong><br>
+          Read Foundation College, Mirpur AJK<br>
+          Score: 936 / 1100
+        </li>
+      </ul>
+    </div>
+
+    <!-- Skills -->
+    <div class="section">
+      <h2>Skills</h2>
+
+      <ul>
+        <li>Cybersecurity Fundamentals</li>
+        <li>Digital Forensics</li>
+        <li>Ethical Hacking</li>
+        <li>Network Security</li>
+        <li>Python Basics</li>
+        <li>Research & Analysis</li>
+        <li>Problem Solving</li>
+        <li>Microsoft Office</li>
+        <li>Communication Skills</li>
+        <li>Team Collaboration</li>
+      </ul>
+    </div>
+
+    <!-- Certificates -->
+    <div class="section">
+      <h2>Certificates & Achievements</h2>
+
+      <div class="certificate-grid">
+
+        <div class="certificate-card">
+          <img src="certificate1.jpg" alt="Hacker X Certificate">
+          <p>Ethical Hacking Course Certificate</p>
+        </div>
+
+        <div class="certificate-card">
+          <img src="certificate2.jpg" alt="Girls in Cyber Security">
+          <p>Girls in Cyber Security 2026</p>
+        </div>
+
+        <div class="certificate-card">
+          <img src="certificate3.jpg" alt="Organizer Certificate">
+          <p>Organizer Appreciation Certificate</p>
+        </div>
+
+        <div class="certificate-card">
+          <img src="certificate4.jpg" alt="IEEE Certificate">
+          <p>IEEE Leadership Seminar Certificate</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Languages -->
+    <div class="section">
+      <h2>Languages</h2>
+
+      <ul>
+        <li>English</li>
+        <li>Urdu</li>
+      </ul>
+    </div>
+
+  </div>
+
+</body>
+</html>
